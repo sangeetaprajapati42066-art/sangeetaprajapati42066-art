@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Sangeeta Prajapati .
 
-<!--
-**sangeetaprajapati42066-art/sangeetaprajapati42066-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ BSc IT Student
 
-Here are some ideas to get you started:
+Aspiring Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me :
+- I am learning Python and Django.
+- Interested in web development and software development.
+- I enjoy building practical projects and improving my programming skills.
+
+Technical Skills
+- Python
+- Django
+- HTML
+- CSS
+- SQL
+
+Projects
+- ResolveAI – Smart Complaint Management System
+- Ghar Ka Digital Saathi – Smart Household Management System
+- Smart Border Surveillance System
+
+Connect With Me
+- GitHub: https://github.com/sangeetaprajapati42066-art
